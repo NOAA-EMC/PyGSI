@@ -1,0 +1,6 @@
+config_files/*.nc4
+logs/
+output/
+_run_error_model_estimate.sh
+pic_sample.png
+__pycache__/
